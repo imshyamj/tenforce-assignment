@@ -1,0 +1,10 @@
+/target/
+/.tools/
+/test-config.local.properties
+/.idea/
+*.iml
+.classpath
+.project
+.settings/
+# VS Code settings
+/.vscode/
